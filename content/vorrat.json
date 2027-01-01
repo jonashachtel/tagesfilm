@@ -1,0 +1,743 @@
+{
+ "packs": [
+  {
+   "cards": [
+    {
+     "topic": "Kamera",
+     "title": "Verschlusszeit: einfrieren oder verwischen",
+     "text": [
+      "Kurze Zeiten wie 1/1000 s frieren Sport ein. Lange Zeiten wie 1 s lassen Wasser fließen.",
+      "Beim Video gilt als Richtwert die 180-Grad-Regel: Verschlusszeit ungefähr der Kehrwert der doppelten Bildrate. Bei 25 Bildern pro Sekunde also 1/50 s. So wirkt Bewegung natürlich."
+     ],
+     "merk": "Video: Verschlusszeit etwa 1 geteilt durch die doppelte Bildrate.",
+     "tun": "Fotografiere fließendes Wasser einmal mit 1/1000 s und einmal mit 1/4 s (Kamera abstützen).",
+     "beispiel": "Freihand gilt als grobe Faustregel: nicht länger als 1 geteilt durch die Brennweite, bei 50 mm also etwa 1/50 s. Ein Bildstabilisator erlaubt längere Zeiten, hält aber nur die Kamera ruhig, nicht das Motiv. Für rennende Kinder oder Hunde sind 1/500 s oder kürzer sinnvoll.",
+     "fehler": "Draußen bei Sonne wird ein Video mit 1/50 s schnell zu hell. Statt die Zeit zu verkürzen, was Bewegungen abgehackt wirken lässt, nutzt man einen ND-Filter, eine Art Sonnenbrille fürs Objektiv."
+    },
+    {
+     "topic": "Finanzen & Börse",
+     "title": "Was ist eine Aktie?",
+     "text": [
+      "Eine Aktie ist ein Anteil an einem Unternehmen. Du bist am Erfolg und am Risiko beteiligt.",
+      "Verdienen kannst du über Kursgewinne und Dividenden. Beides ist nicht garantiert, der Kurs kann auch stark fallen."
+     ],
+     "merk": "Aktie heißt Miteigentum, mit Chance und Risiko.",
+     "tun": null,
+     "beispiel": "Angenommen, eine Firma ist in 1000 Aktien aufgeteilt und du besitzt 10. Dann gehört dir 1 %. Schüttet sie 2000 Euro aus, bekommst du 20 Euro. Der Kurs entsteht durch Angebot und Nachfrage und spiegelt vor allem, was Anleger für die Zukunft erwarten. Deshalb kann eine Aktie trotz guter Zahlen fallen, wenn noch bessere erwartet wurden.",
+     "fehler": "Ein niedriger Kurs heißt nicht, dass eine Aktie billig ist. Entscheidend ist, wie viele Aktien es gibt und was die Firma verdient. Kauf nichts nur, weil es gerade alle tun oder weil es stark gefallen ist."
+    },
+    {
+     "topic": "Unternehmertum & Führung",
+     "title": "Feedback, das ankommt",
+     "text": [
+      "Eine hilfreiche Formel: Situation, Verhalten, Wirkung.",
+      "Beispiel: „Im Meeting gestern hast du Anna zweimal unterbrochen. Danach hat sie nichts mehr gesagt.“ Du beschreibst, was war, statt den Menschen zu bewerten."
+     ],
+     "merk": "Konkretes Verhalten statt Urteil über die Person.",
+     "tun": "Gib heute jemandem ein konkretes Lob nach diesem Muster.",
+     "beispiel": "Auch Positives wird so stärker: „In der Übergabe heute hast du die offenen Punkte schriftlich zusammengefasst. Dadurch wusste die Spätschicht sofort, was zu tun ist.“ Die Person weiß danach genau, was sie wiederholen soll. Bei Kritik folgt am besten eine Frage: „Wie hast du das erlebt?“",
+     "fehler": "Das Sandwich aus Lob, Kritik und Lob verwässert die Botschaft, und Wörter wie „immer“ oder „nie“ lösen sofort Widerspruch aus. Gib Kritik zeitnah, unter vier Augen und zu einer Sache auf einmal."
+    },
+    {
+     "topic": "Kultur",
+     "title": "Warum ein Jahr Schalttage braucht",
+     "text": [
+      "Die Erde braucht für eine Runde um die Sonne rund 365,24 Tage. Ohne Ausgleich würden sich die Jahreszeiten im Kalender langsam verschieben.",
+      "Deshalb gibt es alle vier Jahre den 29. Februar. Volle Jahrhunderte fallen aus, außer sie sind durch 400 teilbar."
+     ],
+     "merk": "Durch 4 ja, durch 100 nein, durch 400 doch.",
+     "tun": null,
+     "beispiel": "2000 war ein Schaltjahr, 1900 keines und 2100 wird keines sein. Diese Regel stammt aus dem Gregorianischen Kalender, den Papst Gregor XIII. 1582 einführte.",
+     "fehler": "Zu glauben, jedes vierte Jahr sei ausnahmslos ein Schaltjahr. In Software führt genau diese Vereinfachung zu Fehlern."
+    }
+   ],
+   "recipe": {
+    "title": "Rote Linsensuppe",
+    "time": "30 Min",
+    "servings": "3 Portionen",
+    "ingredients": [
+     "200 g rote Linsen",
+     "1 Zwiebel, 2 Karotten",
+     "1 EL Tomatenmark",
+     "1 TL Kreuzkümmel",
+     "900 ml Gemüsebrühe",
+     "Zitrone, Salz"
+    ],
+    "steps": [
+     "Zwiebel und Karotten klein schneiden und anbraten.",
+     "Tomatenmark und Kreuzkümmel kurz mitrösten.",
+     "Linsen und Brühe dazu, 20 Minuten köcheln.",
+     "Pürieren, mit Zitrone und Salz abschmecken."
+    ],
+    "tip": "Säure am Ende macht die Suppe frisch."
+   },
+   "quiz": [
+    {
+     "q": "25 Bilder pro Sekunde: welche Verschlusszeit passt?",
+     "a": [
+      "1/25 s",
+      "1/500 s",
+      "1/50 s"
+     ],
+     "c": 2,
+     "why": "180-Grad-Regel: doppelte Bildrate."
+    },
+    {
+     "q": "Was ist eine Dividende?",
+     "a": [
+      "Ein ausgeschütteter Teil des Gewinns",
+      "Eine Gebühr der Bank",
+      "Ein garantierter Zins"
+     ],
+     "c": 0,
+     "why": "Sie kann auch gekürzt werden oder ausfallen."
+    },
+    {
+     "q": "Womit beginnt gutes Feedback nach diesem Muster?",
+     "a": [
+      "Mit einem Urteil",
+      "Mit der Situation",
+      "Mit einem Vergleich"
+     ],
+     "c": 1,
+     "why": "Situation, Verhalten, Wirkung."
+    },
+    {
+     "q": "Wozu dient ein ND-Filter?",
+     "a": [
+      "Er vergrößert das Motiv",
+      "Er nimmt Licht weg",
+      "Er entfernt Rauschen"
+     ],
+     "c": 1,
+     "why": "So bleibt die Videozeit trotz Sonne passend."
+    },
+    {
+     "q": "War 1900 ein Schaltjahr?",
+     "a": [
+      "Nein",
+      "Ja",
+      "Nur in Europa"
+     ],
+     "c": 0,
+     "why": "Durch 100 teilbar, aber nicht durch 400."
+    }
+   ]
+  },
+  {
+   "cards": [
+    {
+     "topic": "Kamera",
+     "title": "Die Drittelregel",
+     "text": [
+      "Teile das Bild gedanklich mit zwei waagerechten und zwei senkrechten Linien in neun Felder.",
+      "Setz wichtige Dinge auf die Linien oder Schnittpunkte, zum Beispiel Augen auf die obere Linie. Regeln darfst du brechen, etwa für strenge Symmetrie."
+     ],
+     "merk": "Motiv auf eine Drittellinie wirkt oft lebendiger als mittig.",
+     "tun": "Aktiviere das Raster in deiner iPhone-Kamera: Einstellungen, Kamera, Raster.",
+     "beispiel": "Bei einer Landschaft legst du den Horizont auf die obere Linie, wenn der Vordergrund spannend ist, und auf die untere, wenn der Himmel die Hauptrolle spielt. Schaut eine Person nach rechts, setz sie auf die linke Linie. So hat der Blick Raum.",
+     "fehler": "Der Horizont kippt. Schon wenige Grad fallen auf. Nutze das Raster auch zum Ausrichten und prüf vor dem Auslösen kurz die Bildränder: Ragt etwas ins Bild, das dort nicht hingehört?"
+    },
+    {
+     "topic": "Finanzen & Börse",
+     "title": "ETF einfach erklärt",
+     "text": [
+      "Ein ETF ist ein börsengehandelter Fonds, der meist einen Index nachbildet, etwa den DAX mit 40 deutschen Konzernen.",
+      "Mit einem Kauf steckt Geld in vielen Firmen. Das verteilt das Risiko, verhindert aber keine Verluste, wenn der ganze Markt fällt."
+     ],
+     "merk": "Ein breiter ETF streut, schützt aber nicht vor Kursstürzen.",
+     "tun": null,
+     "beispiel": "Ein Index ist eine Liste mit Regeln, etwa „die 40 größten deutschen Börsenfirmen“. Der ETF kauft diese Werte nach oder bildet sie über ein Tauschgeschäft ab. Weil niemand Aktien auswählt, sind die Kosten meist niedriger als bei aktiv gemanagten Fonds. Ein Weltindex streut breiter als ein einzelnes Land.",
+     "fehler": "ETF ist nicht gleich sicher. Ein Fonds auf eine einzige Branche oder ein Modethema schwankt oft stark. Prüf, was tatsächlich drin ist, was er jährlich kostet und ob du das Geld lange genug liegen lassen kannst."
+    },
+    {
+     "topic": "Unternehmertum & Führung",
+     "title": "Richtig delegieren",
+     "text": [
+      "Gib nicht nur eine Aufgabe ab, sondern auch Ziel, Termin und Entscheidungsspielraum.",
+      "Vereinbare früh einen Zwischenstand. So kannst du helfen, ohne ständig zu kontrollieren."
+     ],
+     "merk": "Delegiere das Ergebnis, nicht jeden Handgriff.",
+     "tun": null,
+     "beispiel": "Statt „Kümmer dich mal um die Weihnachtsfeier“ sagst du: „Organisiere bis 1. Oktober einen Ort für 30 Personen, Budget 1500 Euro. Du entscheidest selbst, solange wir darunter bleiben. Am 15. September zeigst du mir zwei Vorschläge.“ Ziel, Rahmen, Freiheit und Zwischenstand sind damit geklärt.",
+     "fehler": "Rückdelegation: Jemand kommt mit „Was soll ich machen?“, und du übernimmst wieder. Frag stattdessen: „Was würdest du vorschlagen?“ Und akzeptiere, dass ein gutes Ergebnis anders aussehen darf als deines."
+    },
+    {
+     "topic": "Wissenschaft",
+     "title": "Warum ist der Himmel blau?",
+     "text": [
+      "Sonnenlicht enthält alle Farben. Die Moleküle der Luft streuen kurzwelliges, blaues Licht viel stärker als rotes. Das nennt man Rayleigh-Streuung.",
+      "Abends ist der Weg durch die Luft länger, das Blau wird weggestreut, Rot und Orange bleiben."
+     ],
+     "merk": "Blaues Licht wird in der Luft am stärksten verteilt.",
+     "tun": null,
+     "beispiel": "Die Streuung wächst sehr stark, je kürzer die Wellenlänge ist. Blaues Licht wird deshalb mehrfach stärker gestreut als rotes und erreicht dein Auge aus allen Richtungen. Violett ist noch kurzwelliger, davon kommt aber weniger an und unsere Augen sind dafür weniger empfindlich.",
+     "fehler": "Oft heißt es, der Himmel spiegele das Meer. Das stimmt nicht: Auch mitten auf dem Festland ist er blau. Auf dem Mond ohne Atmosphäre erscheint der Himmel selbst am Tag schwarz."
+    }
+   ],
+   "recipe": {
+    "title": "Shakshuka",
+    "time": "25 Min",
+    "servings": "2 Portionen",
+    "ingredients": [
+     "1 Dose Tomaten (400 g)",
+     "1 Paprika, 1 Zwiebel",
+     "2 Knoblauchzehen",
+     "4 Eier",
+     "Kreuzkümmel, Paprikapulver",
+     "Brot dazu"
+    ],
+    "steps": [
+     "Zwiebel und Paprika anbraten, Knoblauch und Gewürze dazu.",
+     "Tomaten zugeben, 10 Minuten einkochen.",
+     "Mulden formen, Eier hineinschlagen.",
+     "Zugedeckt 6 bis 8 Minuten stocken lassen."
+    ],
+    "tip": "Erst die Soße richtig würzen, dann kommen die Eier."
+   },
+   "quiz": [
+    {
+     "q": "Wie viele Unternehmen enthält der DAX?",
+     "a": [
+      "30",
+      "40",
+      "100"
+     ],
+     "c": 1,
+     "why": "Seit 2021 sind es 40."
+    },
+    {
+     "q": "Was gehört beim Delegieren dazu?",
+     "a": [
+      "Ziel und Termin",
+      "Jeden Schritt vorgeben",
+      "Möglichst wenig erklären"
+     ],
+     "c": 0,
+     "why": "Ziel, Termin und Spielraum."
+    },
+    {
+     "q": "Warum ist der Himmel blau?",
+     "a": [
+      "Das Meer spiegelt sich",
+      "Ozon ist eine blaue Farbe im Himmel",
+      "Blau wird stärker gestreut"
+     ],
+     "c": 2,
+     "why": "Rayleigh-Streuung."
+    },
+    {
+     "q": "Wohin mit dem Horizont bei spannendem Vordergrund?",
+     "a": [
+      "Genau in die Mitte",
+      "Untere Drittellinie",
+      "Obere Drittellinie"
+     ],
+     "c": 2,
+     "why": "So bekommt der Vordergrund Platz."
+    },
+    {
+     "q": "Jemand fragt: „Was soll ich machen?“ Gute Antwort?",
+     "a": [
+      "„Gib her.“",
+      "„Was schlägst du vor?“",
+      "„Egal.“"
+     ],
+     "c": 1,
+     "why": "So bleibt die Verantwortung dort."
+    }
+   ]
+  },
+  {
+   "cards": [
+    {
+     "topic": "Kamera",
+     "title": "Weißabgleich",
+     "text": [
+      "Licht hat eine Farbe. Kerzen wirken orange, Schatten bläulich. Gemessen wird das in Kelvin.",
+      "Tageslicht liegt bei etwa 5500 K, Glühlampen bei etwa 2700 K. Stellst du den Wert passend ein, bleibt Weiß weiß."
+     ],
+     "merk": "Niedrige Kelvin-Zahl: warmes Licht. Hohe Zahl: kühles Licht.",
+     "tun": "In RAW fotografiert lässt sich der Weißabgleich später verlustfrei ändern.",
+     "beispiel": "Du fotografierst Essen am Fenster, während die Deckenlampe brennt. Eine Seite wird bläulich, die andere orange. Die einfachste Lösung: Lampe aus und nur das Tageslicht nutzen. Mischlicht lässt sich nachträglich schwer retten.",
+     "fehler": "Alles wird neutral gezogen, auch der Sonnenuntergang. Warmes Licht ist manchmal die Stimmung, die du zeigen willst. Beim Video legst du den Wert fest, damit die Farbe nicht mitten in der Aufnahme springt."
+    },
+    {
+     "topic": "Finanzen & Börse",
+     "title": "Der Notgroschen",
+     "text": [
+      "Bevor du investierst, brauchst du Geld für Überraschungen: kaputte Waschmaschine, Autoreparatur.",
+      "Oft empfohlen werden drei bis sechs Monatsausgaben, schnell verfügbar, etwa auf einem Tagesgeldkonto."
+     ],
+     "merk": "Erst Puffer, dann Börse.",
+     "tun": "Schätze deine monatlichen Fixkosten.",
+     "beispiel": "Bei 1800 Euro monatlichen Ausgaben wären drei bis sechs Monate etwa 5400 bis 10800 Euro. Das klingt viel, lässt sich aber aufbauen: Ein Dauerauftrag von 150 Euro direkt nach Gehaltseingang ergibt in drei Jahren 5400 Euro, noch ohne Zinsen.",
+     "fehler": "Der Puffer liegt in Aktien. Gerade in einer Krise kann beides zugleich passieren: Du brauchst Geld und die Kurse sind unten. Teure Schulden wie ein überzogenes Konto solltest du vorrangig abbauen."
+    },
+    {
+     "topic": "Unternehmertum & Führung",
+     "title": "Umsatz, Gewinn, Liquidität",
+     "text": [
+      "Umsatz ist alles, was du verkaufst. Gewinn ist, was nach Kosten bleibt. Liquidität ist das Geld, das jetzt verfügbar ist.",
+      "Eine Firma kann Gewinn machen und trotzdem zahlungsunfähig werden, wenn Kunden spät zahlen."
+     ],
+     "merk": "Rechnungen bezahlt man mit Liquidität, nicht mit Gewinn.",
+     "tun": null,
+     "beispiel": "Ein Handwerker stellt im März eine Rechnung über 10000 Euro, Material und Löhne von 7000 Euro zahlt er sofort. Auf dem Papier sind das 3000 Euro Gewinn. Zahlt der Kunde erst im Juni, fehlen bis dahin 7000 Euro in der Kasse.",
+     "fehler": "Nur auf den Umsatz schauen. Führe eine einfache Vorschau für die nächsten drei Monate: Was kommt wann rein, was geht wann raus? Anzahlungen und kurze Zahlungsziele entspannen die Lage."
+    },
+    {
+     "topic": "Grafikdesign",
+     "title": "Kontrast führt das Auge",
+     "text": [
+      "Was sich deutlich unterscheidet, wird zuerst gesehen: groß gegen klein, hell gegen dunkel, Farbe gegen Grau.",
+      "Wenn alles hervorgehoben ist, ist nichts hervorgehoben. Wähle pro Fläche ein Hauptelement."
+     ],
+     "merk": "Ein klarer Blickfang schlägt fünf halbe.",
+     "tun": null,
+     "beispiel": "Ein Plakat für ein Konzert: Der Name der Band riesig, Datum und Ort deutlich kleiner, alles Weitere klein. Wer im Vorbeigehen nur eine Sekunde hinsieht, versteht trotzdem das Wichtigste. Kneif die Augen zusammen: Was du dann noch erkennst, ist dein Blickfang.",
+     "fehler": "Hellgraue Schrift auf weißem Grund sieht elegant aus, ist aber draußen auf dem Handy kaum lesbar. Verlass dich auch nicht allein auf Farbe, denn manche Menschen unterscheiden Rot und Grün schlecht."
+    }
+   ],
+   "recipe": {
+    "title": "Pilzrisotto",
+    "time": "35 Min",
+    "servings": "2 Portionen",
+    "ingredients": [
+     "160 g Risottoreis",
+     "250 g Champignons",
+     "1 Schalotte",
+     "700 ml heiße Brühe",
+     "30 g Parmesan, 1 EL Butter"
+    ],
+    "steps": [
+     "Pilze scharf anbraten und beiseitestellen.",
+     "Schalotte und Reis in Butter glasig dünsten.",
+     "Brühe kellenweise zugeben und rühren, etwa 18 Minuten.",
+     "Pilze und Parmesan unterheben, kurz ruhen lassen."
+    ],
+    "tip": "Heiße Brühe verwenden, sonst stockt das Garen."
+   },
+   "quiz": [
+    {
+     "q": "Welches Licht hat etwa 2700 K?",
+     "a": [
+      "Blauer Schatten",
+      "Mittagssonne",
+      "Warmes Glühlampenlicht"
+     ],
+     "c": 2,
+     "why": "Niedrige Kelvin-Zahlen sind warm."
+    },
+    {
+     "q": "Wie hoch wird ein Notgroschen oft empfohlen?",
+     "a": [
+      "3 bis 6 Monatsausgaben",
+      "1 Wochenausgabe",
+      "5 Jahresgehälter"
+     ],
+     "c": 0,
+     "why": "Schnell verfügbar anlegen."
+    },
+    {
+     "q": "Kann eine profitable Firma zahlungsunfähig werden?",
+     "a": [
+      "Nein, nie",
+      "Ja, wenn das Geld zu spät kommt",
+      "Nur ohne Umsatz"
+     ],
+     "c": 1,
+     "why": "Liquidität ist nicht gleich Gewinn."
+    },
+    {
+     "q": "Was hilft zuerst gegen Mischlicht?",
+     "a": [
+      "Eine Lichtquelle ausschalten",
+      "ISO erhöhen",
+      "Digital zoomen"
+     ],
+     "c": 0,
+     "why": "Ein Licht, eine Farbe."
+    },
+    {
+     "q": "Was zeigt dir, was wann aufs Konto kommt?",
+     "a": [
+      "Logo",
+      "Umsatzziel",
+      "Liquiditätsvorschau"
+     ],
+     "c": 2,
+     "why": "Zahlungszeitpunkte zählen."
+    }
+   ]
+  },
+  {
+   "cards": [
+    {
+     "topic": "Kamera",
+     "title": "Brennweite und Bildwirkung",
+     "text": [
+      "Die Brennweite bestimmt den Bildwinkel. 24 mm ist weit, 85 mm eng.",
+      "Gesichter wirken aus kurzem Abstand verzerrt. Geh für Porträts einen Schritt zurück und zoome heran."
+     ],
+     "merk": "Der Abstand formt die Perspektive, die Brennweite den Ausschnitt.",
+     "tun": "Mach ein Porträt mit 1x aus der Nähe und eines mit 2x oder 3x von weiter weg.",
+     "beispiel": "Die typische iPhone-Hauptkamera entspricht ungefähr 24 bis 28 mm, gut für Räume und Landschaft. Für Porträts wirken etwa 50 bis 85 mm natürlich. Ein weit entfernter Hintergrund erscheint bei langer Brennweite und großem Abstand näher und größer.",
+     "fehler": "Digital bis zum Anschlag zoomen. Dabei wird nur ein Ausschnitt vergrößert und Details gehen verloren. Nutze möglichst die festen Stufen deiner Kameras oder geh näher heran, wenn es kein Gesicht ist."
+    },
+    {
+     "topic": "Finanzen & Börse",
+     "title": "Inflation",
+     "text": [
+      "Inflation heißt, dass das Preisniveau steigt. Für denselben Euro bekommst du weniger.",
+      "Die Europäische Zentralbank strebt mittelfristig 2 % an. Liegt dein Zins darunter, verlierst du Kaufkraft."
+     ],
+     "merk": "Entscheidend ist der Realzins: Zins minus Inflation.",
+     "tun": null,
+     "beispiel": "Kostet ein Einkauf heute 100 Euro und steigen die Preise um 2 % pro Jahr, kostet er in zehn Jahren rund 122 Euro. Gemessen wird Inflation mit einem Warenkorb, der typische Ausgaben wie Miete, Lebensmittel und Energie abbildet. Deine persönliche Teuerung kann deutlich abweichen.",
+     "fehler": "Sinkende Inflation heißt nicht sinkende Preise. Die Preise steigen dann nur langsamer. Fallen sie auf breiter Front, spricht man von Deflation, was für die Wirtschaft gefährlich sein kann."
+    },
+    {
+     "topic": "Unternehmertum & Führung",
+     "title": "Aktives Zuhören",
+     "text": [
+      "Lass ausreden, frag nach und fass in eigenen Worten zusammen: „Verstehe ich richtig, dass …?“",
+      "Das kostet eine Minute und verhindert oft tagelange Missverständnisse."
+     ],
+     "merk": "Erst verstehen, dann antworten.",
+     "tun": null,
+     "beispiel": "Ein Mitarbeiter sagt: „Das Projekt läuft gar nicht.“ Statt sofort Lösungen zu nennen, fragst du: „Was läuft konkret nicht?“ Danach: „Du wartest also seit zwei Wochen auf die Freigabe und kannst nicht weiter?“ Oft ist das Problem dann ein ganz anderes als vermutet.",
+     "fehler": "Innerlich schon die Antwort formulieren, während der andere spricht. Leg das Handy weg, halte eine Pause von zwei, drei Sekunden aus und frag offen mit „Was“ oder „Wie“ statt nur mit Ja-Nein-Fragen."
+    },
+    {
+     "topic": "Kunst",
+     "title": "Impressionismus",
+     "text": [
+      "Um 1870 malten Künstler in Frankreich das Licht des Augenblicks, oft draußen und mit sichtbaren Pinselstrichen.",
+      "Der Name geht auf Monets Bild „Impression, Sonnenaufgang“ zurück und war zunächst spöttisch gemeint."
+     ],
+     "merk": "Nicht jedes Detail, sondern der Eindruck des Lichts.",
+     "tun": null,
+     "beispiel": "Monet malte dasselbe Motiv, etwa Heuhaufen oder die Fassade der Kathedrale von Rouen, immer wieder zu verschiedenen Tageszeiten. Schatten sind bei den Impressionisten oft farbig statt grau oder schwarz. Tubenfarben machten das Malen im Freien viel leichter.",
+     "fehler": "Die Bilder wirken aus der Nähe unfertig. Geh ein paar Schritte zurück, dann mischt dein Auge die Farbtupfer. Für deine Fotos heißt das: Beobachte, wie anders derselbe Ort morgens und abends aussieht."
+    }
+   ],
+   "recipe": {
+    "title": "Pfannkuchen",
+    "time": "20 Min",
+    "servings": "2 Portionen",
+    "ingredients": [
+     "200 g Mehl",
+     "2 Eier",
+     "350 ml Milch",
+     "1 Prise Salz",
+     "Butter zum Braten"
+    ],
+    "steps": [
+     "Alles glatt rühren.",
+     "10 Minuten quellen lassen.",
+     "Butter in der Pfanne erhitzen, Teig dünn verteilen.",
+     "Von beiden Seiten goldbraun backen."
+    ],
+    "tip": "Die erste Portion ist der Temperaturtest."
+   },
+   "quiz": [
+    {
+     "q": "Welches Inflationsziel hat die EZB?",
+     "a": [
+      "2 %",
+      "0 %",
+      "5 %"
+     ],
+     "c": 0,
+     "why": "Mittelfristig 2 Prozent."
+    },
+    {
+     "q": "Zins 1 %, Inflation 3 %: Was passiert?",
+     "a": [
+      "Du gewinnst Kaufkraft",
+      "Nichts ändert sich",
+      "Du verlierst Kaufkraft"
+     ],
+     "c": 2,
+     "why": "Der Realzins ist negativ."
+    },
+    {
+     "q": "Wer malte „Impression, Sonnenaufgang“?",
+     "a": [
+      "Vincent van Gogh",
+      "Claude Monet",
+      "Pablo Picasso"
+     ],
+     "c": 1,
+     "why": "Das Bild gab dem Stil den Namen."
+    },
+    {
+     "q": "Die Inflation sinkt. Was heißt das?",
+     "a": [
+      "Preise fallen",
+      "Preise steigen langsamer",
+      "Zinsen sind null"
+     ],
+     "c": 1,
+     "why": "Fallende Preise wären Deflation."
+    },
+    {
+     "q": "Welche Fragen öffnen ein Gespräch?",
+     "a": [
+      "Fragen mit Was oder Wie",
+      "Ja-Nein-Fragen",
+      "Rhetorische Fragen"
+     ],
+     "c": 0,
+     "why": "Offene Fragen bringen mehr Information."
+    }
+   ]
+  },
+  {
+   "cards": [
+    {
+     "topic": "Kamera",
+     "title": "ISO und Rauschen",
+     "text": [
+      "ISO verstärkt das Sensorsignal. Bei wenig Licht wird das Bild heller, aber körniger.",
+      "Besser ein leicht rauschendes scharfes Foto als ein sauberes verwackeltes."
+     ],
+     "merk": "ISO so niedrig wie möglich, so hoch wie nötig.",
+     "tun": null,
+     "beispiel": "Draußen bei Sonne reicht ISO 100. In einer hellen Wohnung sind es oft 400 bis 1600, beim Konzert auch mehr. Größere Sensoren rauschen bei gleichem ISO meist weniger. Das iPhone legt nachts im Nachtmodus mehrere Aufnahmen übereinander, um Rauschen zu verringern.",
+     "fehler": "Aus Angst vor Rauschen zu dunkel belichten und später stark aufhellen. Dabei tritt das Rauschen erst recht hervor. Belichte lieber gleich passend, ohne die hellen Stellen ausfressen zu lassen."
+    },
+    {
+     "topic": "Finanzen & Börse",
+     "title": "Streuung",
+     "text": [
+      "Steckt alles in einer Aktie, hängt dein Geld an einer Firma.",
+      "Verteilen über Branchen, Länder und Anlageklassen senkt das Risiko einzelner Ausfälle. Das Marktrisiko bleibt."
+     ],
+     "merk": "Nicht alles in einen Korb.",
+     "tun": null,
+     "beispiel": "Zwei Fälle: Jemand hat alles in Aktien des eigenen Arbeitgebers. Gerät die Firma in Not, sind Job und Erspartes gleichzeitig bedroht. Jemand anderes verteilt auf viele Firmen in vielen Ländern. Eine einzelne Pleite fällt dort kaum auf.",
+     "fehler": "Zehn Fonds bedeuten nicht automatisch Streuung, wenn alle dieselben großen Konzerne enthalten. Schau auf die größten Positionen und die Länderverteilung statt auf die Anzahl der Produkte."
+    },
+    {
+     "topic": "Unternehmertum & Führung",
+     "title": "Klein testen (MVP)",
+     "text": [
+      "Ein Minimum Viable Product ist die einfachste Version, mit der du echte Reaktionen bekommst.",
+      "Statt ein Jahr zu bauen, fragst du früh: Würde jemand dafür bezahlen?"
+     ],
+     "merk": "Früh zeigen, aus Antworten lernen, dann ausbauen.",
+     "tun": "Überlege, wie du eine Idee in einer Woche testen könntest.",
+     "beispiel": "Du willst Fotokurse anbieten. Statt Website, Logo und Raum zu besorgen, schreibst du zwanzig Bekannten: „Samstag, zwei Stunden, 25 Euro, wer ist dabei?“ Melden sich vier und zahlen vorab, ist das ein starkes Signal. Meldet sich niemand, hast du einen Abend verloren statt Monate.",
+     "fehler": "Freunden glauben, die „tolle Idee“ sagen. Höflichkeit ist keine Nachfrage. Aussagekräftig sind Handlungen: bezahlen, reservieren, weiterempfehlen. Leg vorher fest, ab welchem Ergebnis du weitermachst."
+    },
+    {
+     "topic": "Musik",
+     "title": "Takt: 3 oder 4?",
+     "text": [
+      "Die meisten Popsongs laufen im Viervierteltakt: eins, zwei, drei, vier.",
+      "Ein Walzer steht im Dreivierteltakt. Die betonte Eins spürst du sofort."
+     ],
+     "merk": "Zähl mit: Walzer in drei, Pop meist in vier.",
+     "tun": null,
+     "beispiel": "Such dir einen Song, klopf mit dem Fuß den Puls und zähl laut mit. Liegt der Schwerpunkt jedes vierte Mal, ist es meist ein Vierviertel. In vielen Popsongs knallt die Snare auf der Zwei und der Vier. „An der schönen blauen Donau“ von Johann Strauss ist ein klassischer Walzer.",
+     "fehler": "Beim Videoschnitt jeden Schnitt exakt auf jede Zählzeit setzen wirkt schnell hektisch. Schneide lieber auf die Eins eines Takts und nutze Ausnahmen bewusst für Höhepunkte."
+    }
+   ],
+   "recipe": {
+    "title": "Ofengemüse mit Feta",
+    "time": "40 Min",
+    "servings": "2 Portionen",
+    "ingredients": [
+     "600 g Gemüse nach Saison",
+     "200 g Feta",
+     "3 EL Olivenöl",
+     "Oregano, Salz, Pfeffer"
+    ],
+    "steps": [
+     "Ofen auf 200 Grad vorheizen.",
+     "Gemüse in gleich große Stücke schneiden, mit Öl und Gewürzen mischen.",
+     "25 Minuten backen.",
+     "Feta darüberbröckeln, weitere 10 Minuten."
+    ],
+    "tip": "Nicht zu voll belegen, sonst dämpft das Gemüse statt zu rösten."
+   },
+   "quiz": [
+    {
+     "q": "Was bewirkt ein hoher ISO-Wert?",
+     "a": [
+      "Mehr Schärfentiefe",
+      "Mehr Rauschen",
+      "Längere Belichtung"
+     ],
+     "c": 1,
+     "why": "Das Signal wird verstärkt."
+    },
+    {
+     "q": "Wofür steht ein MVP beim Gründen?",
+     "a": [
+      "Bester Mitarbeiter",
+      "Fertiges Endprodukt",
+      "Einfachste testbare Version"
+     ],
+     "c": 2,
+     "why": "Minimum Viable Product."
+    },
+    {
+     "q": "In welchem Takt steht ein Walzer?",
+     "a": [
+      "Dreiviertel",
+      "Vierviertel",
+      "Fünfviertel"
+     ],
+     "c": 0,
+     "why": "Eins, zwei, drei."
+    },
+    {
+     "q": "Was ist das stärkste Signal für Nachfrage?",
+     "a": [
+      "„Tolle Idee!“",
+      "Ein Like",
+      "Jemand zahlt vorab"
+     ],
+     "c": 2,
+     "why": "Handlungen zählen."
+    },
+    {
+     "q": "Worauf schaut man bei Streuung?",
+     "a": [
+      "Nur die Zahl der Fonds",
+      "Was in den Fonds steckt",
+      "Den Kurs pro Anteil"
+     ],
+     "c": 1,
+     "why": "Überschneidungen täuschen Vielfalt vor."
+    }
+   ]
+  },
+  {
+   "cards": [
+    {
+     "topic": "Kamera",
+     "title": "Führende Linien",
+     "text": [
+      "Wege, Geländer oder Küsten lenken den Blick ins Bild.",
+      "Such eine Linie, die unten oder seitlich beginnt und zum Motiv führt."
+     ],
+     "merk": "Linien sind Wegweiser für das Auge.",
+     "tun": "Fotografiere heute eine Straße oder Treppe aus tiefer Position.",
+     "beispiel": "Diagonalen wirken dynamisch, waagerechte Linien ruhig, senkrechte stabil. Eine S-Kurve, etwa ein Fluss oder Weg, führt den Blick gemächlich in die Tiefe. Geh in die Hocke, damit die Linie im Vordergrund groß beginnt.",
+     "fehler": "Die Linie führt aus dem Bild hinaus oder endet im Nichts. Dann folgt das Auge und findet nichts. Stell dich so hin, dass am Ende der Linie dein Motiv steht."
+    },
+    {
+     "topic": "Finanzen & Börse",
+     "title": "Der Leitzins",
+     "text": [
+      "Die Zentralbank legt fest, zu welchen Bedingungen Banken bei ihr Geld leihen oder parken.",
+      "Hohe Zinsen verteuern Kredite und bremsen die Inflation. Niedrige Zinsen kurbeln an. Das bewegt auch die Börsen."
+     ],
+     "merk": "Zins rauf: bremsen. Zins runter: anschieben.",
+     "tun": null,
+     "beispiel": "Steigen die Zinsen, wird zum Beispiel ein Hauskredit teurer. Viele verschieben dann den Bau, Firmen investieren weniger, die Nachfrage sinkt und die Preise steigen langsamer. Gleichzeitig bringen Spareinlagen oft mehr. Die Wirkung kommt verzögert, häufig erst nach vielen Monaten.",
+     "fehler": "Erwarten, dass Börsen nur auf den Beschluss reagieren. Kurse bewegen sich vor allem, wenn die Zentralbank anders entscheidet oder redet als erwartet. Aktiv handeln auf Zinsgerüchte ist für Privatanleger riskant."
+    },
+    {
+     "topic": "Unternehmertum & Führung",
+     "title": "Ziele, die greifen",
+     "text": [
+      "SMART heißt: spezifisch, messbar, attraktiv, realistisch, terminiert.",
+      "Aus „mehr Sport“ wird „bis März zweimal pro Woche 30 Minuten laufen“."
+     ],
+     "merk": "Ein Ziel ohne Termin bleibt ein Wunsch.",
+     "tun": null,
+     "beispiel": "Aus „Ich will besser fotografieren“ wird: „Bis 31. März habe ich jede Woche zwanzig Porträts gemacht und am Monatsende die fünf besten ausgewählt.“ Du siehst jede Woche, ob du dran bist, und kannst nachsteuern.",
+     "fehler": "Nur Ergebnisziele setzen, die du nicht allein steuerst, etwa „1000 Follower“. Ergänze ein Handlungsziel, das in deiner Hand liegt, wie „zwei Beiträge pro Woche“. Und lieber drei Ziele ernsthaft als zwölf halb."
+    },
+    {
+     "topic": "Webdesign",
+     "title": "Weißraum",
+     "text": [
+      "Freie Fläche ist kein verschenkter Platz. Sie ordnet, was zusammengehört, und gibt Luft zum Lesen.",
+      "Faustregel: Abstand innerhalb einer Gruppe kleiner als zwischen Gruppen."
+     ],
+     "merk": "Nähe zeigt Zusammengehörigkeit.",
+     "tun": null,
+     "beispiel": "Ein Formular: Steht die Beschriftung nah an ihrem Feld und weit weg vom nächsten, versteht man es ohne eine einzige Linie. Sind alle Abstände gleich, muss man raten, was wozu gehört. Feste Stufen wie 8, 16 und 32 Pixel halten ein Layout ruhig.",
+     "fehler": "Jede freie Stelle füllen, weil sie „leer“ aussieht. Nimm vor dem Veröffentlichen ein Element weg und prüf, ob etwas fehlt. Auch Zeilen brauchen Luft: etwa das Anderthalbfache der Schriftgröße liest sich angenehm."
+    }
+   ],
+   "recipe": {
+    "title": "Carbonara",
+    "time": "25 Min",
+    "servings": "2 Portionen",
+    "ingredients": [
+     "200 g Spaghetti",
+     "100 g Guanciale oder Speck",
+     "2 Eigelb, 1 ganzes Ei",
+     "50 g Pecorino",
+     "Schwarzer Pfeffer"
+    ],
+    "steps": [
+     "Nudeln kochen, Speck knusprig braten.",
+     "Eier mit Käse und viel Pfeffer verrühren.",
+     "Pfanne vom Herd nehmen, Nudeln und etwas Kochwasser zum Speck geben.",
+     "Eimasse unterrühren, bis sie cremig ist."
+    ],
+    "tip": "Ohne Hitze mischen, sonst gibt es Rührei."
+   },
+   "quiz": [
+    {
+     "q": "Was bewirken höhere Leitzinsen meist?",
+     "a": [
+      "Kredite werden teurer",
+      "Kredite werden billiger",
+      "Preise steigen schneller"
+     ],
+     "c": 0,
+     "why": "So soll die Inflation gebremst werden."
+    },
+    {
+     "q": "Wofür steht das T in SMART?",
+     "a": [
+      "Teamfähig",
+      "Terminiert",
+      "Teuer"
+     ],
+     "c": 1,
+     "why": "Jedes Ziel braucht einen Zeitpunkt."
+    },
+    {
+     "q": "Wie kommt die Carbonara cremig statt als Rührei?",
+     "a": [
+      "Eier mitkochen",
+      "Sehr heiß braten",
+      "Pfanne vom Herd nehmen"
+     ],
+     "c": 2,
+     "why": "Die Restwärme reicht."
+    },
+    {
+     "q": "Wann bewegen Zinsentscheide Kurse besonders?",
+     "a": [
+      "Wenn sie überraschen",
+      "Immer gleich stark",
+      "Nie"
+     ],
+     "c": 0,
+     "why": "Erwartetes ist oft schon eingepreist."
+    },
+    {
+     "q": "Was ist ein Handlungsziel?",
+     "a": [
+      "1000 Follower",
+      "Berühmt werden",
+      "Zwei Beiträge pro Woche"
+     ],
+     "c": 2,
+     "why": "Es liegt in deiner Hand."
+    }
+   ]
+  }
+ ]
+}

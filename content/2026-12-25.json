@@ -1,0 +1,158 @@
+{
+ "news": [
+  {
+   "title": "Ukraine: Weihnachts-Waffenruhe ist vorbei",
+   "text": "Die befristete Feuerpause lief am Freitagabend aus. Im Hinterland blieb es weitgehend ruhig, an der Front gab es aber Verstöße. Nach ukrainischen Angaben starben am Freitag mindestens drei Zivilisten. Russland lehnte eine Verlängerung ab. Zugesagt sind weitere Feuerpausen um Neujahr und das orthodoxe Weihnachten. Der ukrainische Generalstab zählte am Freitag trotz Waffenruhe 38 russische Angriffsversuche. Das US-Militär in Europa sprach dennoch von weitgehender Zurückhaltung: Große Langstreckenangriffe seien nicht gemeldet worden. Selenskyj hatte vorgeschlagen, die Waffen über alle Feiertage durchgehend schweigen zu lassen. Der Kreml erklärte, dafür liege kein konkreter Vorschlag vor. Das Schwarze Meer ist von den zugesagten Pausen ausgenommen.",
+   "source": "tagesschau.de",
+   "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html"
+  },
+  {
+   "title": "Finnland schießt russischen Marschflugkörper ab",
+   "text": "Der Flugkörper war am Mittwoch in den finnischen Luftraum eingedrungen. Laut Grenzschutz stammt er aus Russland. Präsident Stubb sieht bisher keinen Anlass, von einem gezielten Angriff auf Finnland auszugehen, nennt den Vorfall aber sehr ernst. Finnland stimmt sich mit den NATO-Partnern ab. Nach finnischen Angaben handelt es sich um einen luftgestützten Marschflugkörper vom Typ KH-101, der bis zu 400 Kilogramm Sprengstoff tragen kann. Kampfjets verfolgten ihn rund eine halbe Stunde. Abgeschossen wurde er, weil die Behörden befürchteten, er fliege auf ein Waffendepot bei Haapajärvi zu. Die Trümmer wurden inzwischen gezielt gesprengt, der Luftraum über der Stelle blieb vorerst gesperrt.",
+   "source": "tagesschau.de",
+   "url": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html"
+  },
+  {
+   "title": "Streit um KI-Chips zwischen USA und China",
+   "text": "Trump will ein Gesetz unterschreiben, das den Export leistungsfähiger KI-Chips nach China und in weitere Länder begrenzt, obwohl er es selbst kritisiert. Der Kongress hatte ohne Gegenstimme zugestimmt. China droht mit Gegenmaßnahmen. Für die Börse relevant: Das betrifft Chiphersteller wie Nvidia. Auch Partner wie Japan und die Niederlande sollen ihre Exportregeln verschärfen, und Firmen müssen den Weg ihrer Chips genauer nachverfolgen. China sieht darin einen Widerspruch zu den Absprachen zwischen Trump und Xi und warnt vor Störungen der weltweiten Lieferketten. Welche Gegenmaßnahmen kommen könnten, ist offen. Zuletzt hatten beide Länder noch ihre Zollpause verlängert.",
+   "source": "tagesschau.de",
+   "url": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html"
+  },
+  {
+   "title": "ISS: Reparatur im All noch nicht geschafft",
+   "text": "An der Raumstation ist einer von zwei Kühlkreisläufen ausgefallen. Zwei Astronauten arbeiteten an Heiligabend mehr als sechs Stunden außen, eine klemmende Halterung stoppte den Ausbau der defekten Pumpe. Laut NASA besteht keine Gefahr, weitere Einsätze sind nötig. Das Kühlsystem verhindert, dass die Elektronik überhitzt. Zwei der vier Kühlmittelleitungen konnten die Astronauten immerhin von der Pumpe trennen. Nicht unbedingt benötigte Geräte sind vorsorglich abgeschaltet. Schon 2010 und 2013 mussten Kühlpumpen bei Außeneinsätzen getauscht werden. Die Station ist seit rund 25 Jahren ständig bewohnt.",
+   "source": "tagesschau.de",
+   "url": "https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html"
+  },
+  {
+   "title": "Jahresbilanz der Bundesregierung",
+   "text": "Schwarz-Rot hat 2026 mehr als 150 Gesetze beschlossen, darunter das Altersvorsorgedepot, die neue Grundsicherung (statt Bürgergeld) und ein Sparpaket für die Krankenkassen. Offen sind die großen Reformen bei Rente, Arbeitsmarkt und Einkommensteuer. Außerdem beschlossen: schnellere Asylverfahren, ein Gesetz zum Schutz kritischer Infrastruktur, das Ende des bisherigen Heizungsgesetzes und schnellere Genehmigungen für Straßen und Schienen. Zur Entlastung gab es zweimal einen Tankrabatt. Über Arbeitsmarkt und Einkommensteuer soll es wohl gleich Anfang 2027 gehen.",
+   "source": "tagesschau.de",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html"
+  }
+ ],
+ "cards": [
+  {
+   "topic": "Kamera",
+   "title": "Das Belichtungsdreieck",
+   "text": [
+    "Wie hell ein Foto wird, bestimmen drei Regler: Blende, Verschlusszeit und ISO.",
+    "Die Blende ist die Öffnung im Objektiv. Kleine Zahl (f/1.8) heißt große Öffnung. Die Verschlusszeit sagt, wie lange Licht auf den Sensor fällt. ISO verstärkt das Signal, kostet bei hohen Werten aber Bildqualität durch Rauschen.",
+    "Drehst du an einem Regler, kannst du mit einem anderen ausgleichen."
+   ],
+   "merk": "Blende steuert Schärfentiefe, Zeit steuert Bewegung, ISO ist der Notnagel.",
+   "tun": "Stell im Modus A (Av) die kleinste Blendenzahl ein und fotografiere eine Tasse. Dann f/8. Vergleiche den Hintergrund.",
+   "beispiel": "Du fotografierst abends in der Küche und das Bild ist zu dunkel. Zuerst öffnest du die Blende, etwa auf f/1.8. Reicht das nicht, verlängerst du die Zeit, aber bei bewegten Menschen nicht länger als etwa 1/125 s. Erst dann erhöhst du ISO. Jede Verdopplung oder Halbierung des Lichts heißt eine Blendenstufe: 1/125 statt 1/250 s ist eine Stufe heller, ISO 800 statt 400 ebenfalls.",
+   "fehler": "Viele drehen sofort ISO hoch oder lassen alles auf Automatik und wundern sich über verwackelte oder körnige Bilder. Frag dich vor dem Auslösen: Was ist mir wichtiger, ein unscharfer Hintergrund oder eingefrorene Bewegung? Danach richtet sich, welchen Regler du zuerst festlegst."
+  },
+  {
+   "topic": "Finanzen & Börse",
+   "title": "Zinseszins: Zeit arbeitet für dich",
+   "text": [
+    "Beim Zinseszins bekommst du Erträge auch auf frühere Erträge. Am Anfang merkt man wenig, später sehr viel.",
+    "Faustregel 72: Teile 72 durch die jährliche Rendite in Prozent. Bei 6 % verdoppelt sich Geld in rund 12 Jahren. Die 6 % sind ein Rechenbeispiel, keine zugesagte Rendite.",
+    "Die Regel gilt auch andersherum: Bei 3 % Inflation halbiert sich die Kaufkraft in etwa 24 Jahren."
+   ],
+   "merk": "72 geteilt durch den Prozentsatz ergibt die ungefähren Jahre bis zur Verdopplung.",
+   "tun": "Rechne aus, was dein Tagesgeldzins nach dieser Regel bringt.",
+   "beispiel": "Rechenbeispiel mit angenommenen 6 % pro Jahr: Aus 1000 Euro werden nach zehn Jahren rund 1790 Euro, nach zwanzig rund 3210 und nach dreißig rund 5740. Im ersten Jahrzehnt kommen etwa 790 Euro dazu, im dritten etwa 2530, ohne dass du einen Cent nachlegst. Echte Renditen schwanken und können auch negativ sein.",
+   "fehler": "Kosten werden unterschätzt. Sie wirken wie ein umgekehrter Zinseszins: Ein Prozentpunkt Gebühren pro Jahr frisst über Jahrzehnte einen großen Teil des Ergebnisses. Schau deshalb bei jedem Produkt zuerst nach den laufenden Kosten."
+  },
+  {
+   "topic": "Unternehmertum & Führung",
+   "title": "Die Eisenhower-Matrix",
+   "text": [
+    "Sortiere Aufgaben nach zwei Fragen: Ist es wichtig? Ist es dringend?",
+    "Wichtig und dringend: sofort. Wichtig, nicht dringend: einplanen. Dringend, nicht wichtig: abgeben. Weder noch: streichen.",
+    "Wer führt, sollte viel Zeit im Feld „wichtig, nicht dringend“ verbringen. Dort entstehen Strategie, Training und Vorsorge."
+   ],
+   "merk": "Dringend ist nicht dasselbe wie wichtig.",
+   "tun": "Schreib drei offene Aufgaben auf und ordne jede einem Feld zu.",
+   "beispiel": "Ein Tag in einem kleinen Betrieb: Der Server ist ausgefallen (wichtig und dringend). Die Ausbildung einer neuen Kollegin planen (wichtig, nicht dringend). Eine Lieferung quittieren (dringend, aber abgebbar). Den zehnten Newsletter lesen (streichen). Ohne Sortierung gewinnt meist das Lauteste, nicht das Wichtigste.",
+   "fehler": "Alles landet in „wichtig und dringend“. Hilfreich ist eine Gegenfrage: Was passiert, wenn das eine Woche liegen bleibt? Und blocke für die wichtigen, ruhigen Aufgaben einen festen Termin im Kalender, sonst finden sie nie statt."
+  },
+  {
+   "topic": "Wissenschaft & Technik",
+   "title": "Wie eine KI Sprache lernt",
+   "text": [
+    "Sprachmodelle werden mit riesigen Textmengen trainiert. Dabei lernen sie, das nächste Wortstück vorherzusagen, und passen Milliarden Zahlenwerte an.",
+    "Aus dieser einfachen Aufgabe entstehen erstaunliche Fähigkeiten. Das Modell schlägt aber nicht automatisch nach, ob etwas wahr ist."
+   ],
+   "merk": "Flüssig formuliert heißt nicht richtig.",
+   "tun": null,
+   "beispiel": "Du fragst nach der Quelle eines Zitats. Ein Modell kann einen überzeugend klingenden Buchtitel nennen, den es nie gab, weil er gut zum Satz passt. Mit angeschlossener Suche wird das seltener, aber nicht unmöglich.",
+   "fehler": "Antworten ungeprüft übernehmen. Bei Geld, Gesundheit und Recht gilt: Quelle öffnen und selbst lesen. Und gib keine Passwörter oder vertraulichen Daten ein, wenn du nicht weißt, was damit passiert."
+  }
+ ],
+ "recipe": {
+  "title": "Spaghetti aglio e olio",
+  "time": "20 Min",
+  "servings": "2 Portionen",
+  "ingredients": [
+   "200 g Spaghetti",
+   "4 Knoblauchzehen",
+   "5 EL Olivenöl",
+   "Chiliflocken",
+   "Petersilie, Salz"
+  ],
+  "steps": [
+   "Spaghetti in Salzwasser kochen.",
+   "Knoblauch in Scheiben im Öl bei kleiner Hitze hellgolden braten, Chili dazu.",
+   "Eine Tasse Nudelwasser abschöpfen.",
+   "Nudeln mit etwas Nudelwasser in der Pfanne schwenken, Petersilie dazu."
+  ],
+  "tip": "Das stärkehaltige Nudelwasser verbindet Öl und Nudeln zu einer Soße."
+ },
+ "quiz": [
+  {
+   "q": "Welche Blende ergibt den unschärfsten Hintergrund?",
+   "a": [
+    "f/1.8",
+    "f/8",
+    "f/16"
+   ],
+   "c": 0,
+   "why": "Kleine Zahl, große Öffnung, geringe Schärfentiefe."
+  },
+  {
+   "q": "Wie lange dauert bei 6 % ungefähr eine Verdopplung?",
+   "a": [
+    "6 Jahre",
+    "12 Jahre",
+    "20 Jahre"
+   ],
+   "c": 1,
+   "why": "72 geteilt durch 6 ist 12."
+  },
+  {
+   "q": "Was tust du mit Aufgaben, die wichtig, aber nicht dringend sind?",
+   "a": [
+    "Streichen",
+    "Abgeben",
+    "Fest einplanen"
+   ],
+   "c": 2,
+   "why": "Sonst werden sie erst angegangen, wenn es brennt."
+  },
+  {
+   "q": "Was ist eine Blendenstufe?",
+   "a": [
+    "Doppeltes oder halbes Licht",
+    "Ein Objektivwechsel",
+    "Zehn ISO-Schritte"
+   ],
+   "c": 0,
+   "why": "Jede Verdopplung oder Halbierung ist eine Stufe."
+  },
+  {
+   "q": "Was tun, bevor du einer KI-Antwort bei Geldfragen folgst?",
+   "a": [
+    "Nur schneller fragen",
+    "Nichts",
+    "Quelle selbst prüfen"
+   ],
+   "c": 2,
+   "why": "Flüssig heißt nicht richtig."
+  }
+ ]
+}

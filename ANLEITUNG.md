@@ -6,7 +6,7 @@ Jeden Morgen entsteht genau eine neue Ausgabe auf Deutsch. Lesezeit mit Quiz: et
 1. Heutiges Datum in Europe/Berlin bestimmen: `TZ=Europe/Berlin date +%F`.
 2. Steht das Datum schon in `content/index.json`, nichts tun.
 3. Die Dateien der letzten 14 Ausgaben und `content/vorrat.json` ansehen. Kartentitel, Rezepte und Quizfragen nicht wiederholen.
-4. Nachrichten der letzten 24 Stunden recherchieren (z. B. tagesschau.de, deutschlandfunk.de) und jede Quelle wirklich öffnen.
+4. Nachrichten der letzten 24 bis 48 Stunden recherchieren und jede Quelle wirklich öffnen. Nur diese Seiten verwenden: www.deutschlandfunk.de, www.deutschlandfunkkultur.de, www.deutschlandfunknova.de, www.bundesregierung.de, www.ecb.europa.eu, www.destatis.de, www.nasa.gov. Seiten, die den Abruf ablehnen, nicht auf anderem Weg laden.
 5. `content/JJJJ-MM-TT.json` schreiben, Aufbau wie `content/2026-12-25.json`.
 6. Das Datum in `content/index.json` unter `days` anhängen.
 7. `python3 pruefen.py JJJJ-MM-TT` ausführen. Nur bei „OK“ committen und auf `main` pushen.
